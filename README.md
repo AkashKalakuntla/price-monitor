@@ -62,12 +62,12 @@ sample_output/        output from a 7-day demo run
 
 ## Run it
 
-You need Python 3.11+ and PostgreSQL. If you have Docker, `docker compose up -d` starts a PostgreSQL that matches the default settings.
+You need Python 3.11+ and PostgreSQL. If you have Docker, `docker compose up -d` starts a PostgreSQL on port 5432 that matches the default settings. If something else already uses 5432 on your machine, set `PG_PORT=5433` in `.env` and change the port in `DATABASE_URL` to match.
 
 ```bash
 python -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt
-playwright install chromium        # only needed for the Playwright fetcher
+python -m playwright install chromium   # only needed for the Playwright fetcher
 
 cp .env.example .env               # then edit if your database differs
 set -a && source .env && set +a
@@ -110,6 +110,7 @@ Example responses are in `sample_output/api_*.json`.
 ## Tests
 
 ```bash
+docker compose exec db createdb -U postgres pricemon_test   # once, if you use the Docker database
 export PRICEMON_TEST_DATABASE_URL=postgresql://postgres:postgres@localhost:5432/pricemon_test
 pytest -q
 ```
@@ -144,4 +145,4 @@ Each run's changes are in `sample_output/changes_run_N.csv`. The rendered dashbo
 - The store and all its products and prices are synthetic. No real site is scraped by this project.
 - The scheduler in `--every` is a simple loop, enough for one machine. For production you would use cron, a systemd timer, or a task queue such as Celery beat.
 - Prices are compared as decimals, so currency formatting (commas, symbols) does not cause false changes.
-- The test suite exercises the HTTP fetcher. The Playwright fetcher uses the same parser and retry logic; run it once with `python -m monitor.run` after `playwright install chromium` to check it on your machine.
+- The test suite exercises the HTTP fetcher. The Playwright fetcher uses the same parser and retry logic; run it once with `python -m monitor.run` after `python -m playwright install chromium` to check it on your machine.
