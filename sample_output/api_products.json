@@ -1,0 +1,47 @@
+[
+    {
+        "sku": "NW-0001",
+        "name": "Steel water bottle",
+        "category": "Kitchen",
+        "url": "http://127.0.0.1:8001/product/NW-0001",
+        "price": "110.68",
+        "in_stock": false,
+        "run_id": 7
+    },
+    {
+        "sku": "NW-0002",
+        "name": "Ceramic mug",
+        "category": "Kitchen",
+        "url": "http://127.0.0.1:8001/product/NW-0002",
+        "price": "103.78",
+        "in_stock": true,
+        "run_id": 7
+    },
+    {
+        "sku": "NW-0003",
+        "name": "Chef knife",
+        "category": "Kitchen",
+        "url": "http://127.0.0.1:8001/product/NW-0003",
+        "price": "20.52",
+        "in_stock": true,
+        "run_id": 7
+    },
+    {
+        "sku": "NW-0004",
+        "name": "Cutting board",
+        "category": "Kitchen",
+        "url": "http://127.0.0.1:8001/product/NW-0004",
+        "price": "43.76",
+        "in_stock": false,
+        "run_id": 7
+    },
+    {
+        "sku": "NW-0005",
+        "name": "Spice rack",
+        "category": "Kitchen",
+        "url": "http://127.0.0.1:8001/product/NW-0005",
+        "price": "99.54",
+        "in_stock": false,
+        "run_id": 7
+    }
+]

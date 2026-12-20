@@ -1,0 +1,11 @@
+sku,name,change,old_price,new_price,pct_change
+NW-0004,Cutting board,price_drop,51.50,43.76,-15.03
+NW-0008,Tea kettle,price_rise,101.09,104.69,3.56
+NW-0011,Coffee grinder,price_drop,99.96,84.07,-15.90
+NW-0014,Bread box,price_rise,126.21,129.72,2.78
+NW-0026,Door mat,price_rise,30.19,42.28,40.05
+NW-0028,Curtain set,price_rise,64.83,78.48,21.06
+NW-0030,Mirror,price_drop,19.47,17.38,-10.73
+NW-0043,Balance ball,price_drop,5.77,5.30,-8.15
+NW-0047,Massage ball,price_drop,103.81,102.04,-1.71
+NW-0047,Massage ball,out_of_stock,103.81,102.04,

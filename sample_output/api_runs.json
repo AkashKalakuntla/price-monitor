@@ -1,0 +1,72 @@
+[
+    {
+        "id": 7,
+        "started_at": "2026-12-20T07:48:55.144560Z",
+        "finished_at": "2026-12-20T07:48:55.755589Z",
+        "store_url": "http://127.0.0.1:8001",
+        "pages_fetched": 4,
+        "items_found": 48,
+        "status": "ok",
+        "note": null
+    },
+    {
+        "id": 6,
+        "started_at": "2026-12-20T07:48:53.743028Z",
+        "finished_at": "2026-12-20T07:48:54.353105Z",
+        "store_url": "http://127.0.0.1:8001",
+        "pages_fetched": 4,
+        "items_found": 48,
+        "status": "ok",
+        "note": null
+    },
+    {
+        "id": 5,
+        "started_at": "2026-12-20T07:48:52.251637Z",
+        "finished_at": "2026-12-20T07:48:52.861404Z",
+        "store_url": "http://127.0.0.1:8001",
+        "pages_fetched": 4,
+        "items_found": 48,
+        "status": "ok",
+        "note": null
+    },
+    {
+        "id": 4,
+        "started_at": "2026-12-20T07:48:50.560156Z",
+        "finished_at": "2026-12-20T07:48:51.169618Z",
+        "store_url": "http://127.0.0.1:8001",
+        "pages_fetched": 4,
+        "items_found": 48,
+        "status": "ok",
+        "note": null
+    },
+    {
+        "id": 3,
+        "started_at": "2026-12-20T07:48:49.136598Z",
+        "finished_at": "2026-12-20T07:48:49.745477Z",
+        "store_url": "http://127.0.0.1:8001",
+        "pages_fetched": 4,
+        "items_found": 48,
+        "status": "ok",
+        "note": null
+    },
+    {
+        "id": 2,
+        "started_at": "2026-12-20T07:48:47.748086Z",
+        "finished_at": "2026-12-20T07:48:48.356595Z",
+        "store_url": "http://127.0.0.1:8001",
+        "pages_fetched": 4,
+        "items_found": 48,
+        "status": "ok",
+        "note": null
+    },
+    {
+        "id": 1,
+        "started_at": "2026-12-20T07:48:46.364168Z",
+        "finished_at": "2026-12-20T07:48:46.972483Z",
+        "store_url": "http://127.0.0.1:8001",
+        "pages_fetched": 4,
+        "items_found": 48,
+        "status": "ok",
+        "note": null
+    }
+]

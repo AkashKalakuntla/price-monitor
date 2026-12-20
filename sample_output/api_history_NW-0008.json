@@ -1,0 +1,54 @@
+{
+    "product": {
+        "sku": "NW-0008",
+        "name": "Tea kettle",
+        "category": "Kitchen",
+        "url": "http://127.0.0.1:8001/product/NW-0008",
+        "first_seen": "2026-12-20T07:48:46.972483Z",
+        "last_seen": "2026-12-20T07:48:55.755589Z"
+    },
+    "history": [
+        {
+            "run_id": 1,
+            "started_at": "2026-12-20T07:48:46.364168Z",
+            "price": "109.83",
+            "in_stock": true
+        },
+        {
+            "run_id": 2,
+            "started_at": "2026-12-20T07:48:47.748086Z",
+            "price": "88.50",
+            "in_stock": true
+        },
+        {
+            "run_id": 3,
+            "started_at": "2026-12-20T07:48:49.136598Z",
+            "price": "101.09",
+            "in_stock": true
+        },
+        {
+            "run_id": 4,
+            "started_at": "2026-12-20T07:48:50.560156Z",
+            "price": "101.09",
+            "in_stock": false
+        },
+        {
+            "run_id": 5,
+            "started_at": "2026-12-20T07:48:52.251637Z",
+            "price": "101.09",
+            "in_stock": false
+        },
+        {
+            "run_id": 6,
+            "started_at": "2026-12-20T07:48:53.743028Z",
+            "price": "101.09",
+            "in_stock": false
+        },
+        {
+            "run_id": 7,
+            "started_at": "2026-12-20T07:48:55.144560Z",
+            "price": "104.69",
+            "in_stock": false
+        }
+    ]
+}

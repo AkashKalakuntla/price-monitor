@@ -1,0 +1,22 @@
+sku,name,change,old_price,new_price,pct_change
+NW-0003,Chef knife,price_drop,20.68,18.13,-12.33
+NW-0005,Spice rack,out_of_stock,99.54,99.54,
+NW-0008,Tea kettle,price_rise,88.50,101.09,14.23
+NW-0012,Dish rack,out_of_stock,89.21,89.99,
+NW-0016,Pepper mill,price_rise,8.23,9.07,10.21
+NW-0019,Wall clock,price_rise,79.13,83.09,5.00
+NW-0019,Wall clock,out_of_stock,79.13,83.09,
+NW-0024,Scented candle,price_drop,102.30,97.23,-4.96
+NW-0024,Scented candle,out_of_stock,102.30,97.23,
+NW-0026,Door mat,price_drop,36.95,30.19,-18.29
+NW-0026,Door mat,out_of_stock,36.95,30.19,
+NW-0032,Coasters,back_in_stock,67.74,67.74,
+NW-0033,Yoga mat,price_drop,60.55,50.48,-16.63
+NW-0035,Foam roller,price_drop,67.93,65.66,-3.34
+NW-0036,Jump rope,price_drop,39.03,36.18,-7.30
+NW-0037,Dumbbell set,price_drop,57.65,49.51,-14.12
+NW-0040,Kettlebell,price_rise,23.88,26.59,11.35
+NW-0042,Grip trainer,out_of_stock,51.29,51.29,
+NW-0044,Ankle weights,price_rise,11.19,13.53,20.91
+NW-0046,Pull-up bar,price_rise,89.65,102.33,14.14
+NW-0048,Step platform,price_rise,114.14,117.40,2.86

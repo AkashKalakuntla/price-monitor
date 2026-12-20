@@ -1,0 +1,8 @@
+sku,name,change,old_price,new_price,pct_change
+NW-0003,Chef knife,price_rise,18.13,20.52,13.18
+NW-0014,Bread box,price_drop,115.04,92.36,-19.71
+NW-0018,Throw blanket,out_of_stock,88.80,88.80,
+NW-0025,Table runner,price_rise,112.94,115.03,1.85
+NW-0036,Jump rope,out_of_stock,36.18,36.18,
+NW-0039,Water flask,price_rise,116.65,127.19,9.04
+NW-0041,Ab wheel,price_rise,106.29,119.29,12.23

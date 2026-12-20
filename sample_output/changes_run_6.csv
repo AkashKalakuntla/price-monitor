@@ -1,0 +1,17 @@
+sku,name,change,old_price,new_price,pct_change
+NW-0004,Cutting board,out_of_stock,51.50,51.50,
+NW-0006,Glass jar set,price_drop,67.28,59.63,-11.37
+NW-0012,Dish rack,price_rise,80.22,94.54,17.85
+NW-0012,Dish rack,back_in_stock,80.22,94.54,
+NW-0014,Bread box,price_rise,92.36,126.21,36.65
+NW-0015,Olive oil cruet,price_drop,78.89,72.17,-8.52
+NW-0016,Pepper mill,price_rise,9.07,9.21,1.54
+NW-0017,Desk lamp,price_drop,30.23,29.27,-3.18
+NW-0020,Plant pot,price_drop,8.41,7.38,-12.25
+NW-0023,Bookend pair,back_in_stock,62.36,62.36,
+NW-0028,Curtain set,price_drop,77.32,64.83,-16.15
+NW-0029,Side table,price_rise,78.44,84.61,7.87
+NW-0031,Vase,price_drop,32.47,26.77,-17.55
+NW-0037,Dumbbell set,price_rise,49.51,63.57,28.40
+NW-0038,Gym towel,price_rise,48.36,50.93,5.31
+NW-0042,Grip trainer,price_drop,51.29,41.18,-19.71

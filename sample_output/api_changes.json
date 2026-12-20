@@ -1,0 +1,90 @@
+[
+    {
+        "id": 79,
+        "run_id": 7,
+        "sku": "NW-0047",
+        "kind": "out_of_stock",
+        "old_price": "103.81",
+        "new_price": "102.04",
+        "pct_change": null,
+        "detected_at": "2026-12-20T07:48:55.755589Z",
+        "name": "Massage ball"
+    },
+    {
+        "id": 78,
+        "run_id": 7,
+        "sku": "NW-0047",
+        "kind": "price_drop",
+        "old_price": "103.81",
+        "new_price": "102.04",
+        "pct_change": "-1.71",
+        "detected_at": "2026-12-20T07:48:55.755589Z",
+        "name": "Massage ball"
+    },
+    {
+        "id": 77,
+        "run_id": 7,
+        "sku": "NW-0043",
+        "kind": "price_drop",
+        "old_price": "5.77",
+        "new_price": "5.30",
+        "pct_change": "-8.15",
+        "detected_at": "2026-12-20T07:48:55.755589Z",
+        "name": "Balance ball"
+    },
+    {
+        "id": 76,
+        "run_id": 7,
+        "sku": "NW-0030",
+        "kind": "price_drop",
+        "old_price": "19.47",
+        "new_price": "17.38",
+        "pct_change": "-10.73",
+        "detected_at": "2026-12-20T07:48:55.755589Z",
+        "name": "Mirror"
+    },
+    {
+        "id": 75,
+        "run_id": 7,
+        "sku": "NW-0028",
+        "kind": "price_rise",
+        "old_price": "64.83",
+        "new_price": "78.48",
+        "pct_change": "21.06",
+        "detected_at": "2026-12-20T07:48:55.755589Z",
+        "name": "Curtain set"
+    },
+    {
+        "id": 74,
+        "run_id": 7,
+        "sku": "NW-0026",
+        "kind": "price_rise",
+        "old_price": "30.19",
+        "new_price": "42.28",
+        "pct_change": "40.05",
+        "detected_at": "2026-12-20T07:48:55.755589Z",
+        "name": "Door mat"
+    },
+    {
+        "id": 73,
+        "run_id": 7,
+        "sku": "NW-0014",
+        "kind": "price_rise",
+        "old_price": "126.21",
+        "new_price": "129.72",
+        "pct_change": "2.78",
+        "detected_at": "2026-12-20T07:48:55.755589Z",
+        "name": "Bread box"
+    },
+    {
+        "id": 72,
+        "run_id": 7,
+        "sku": "NW-0011",
+        "kind": "price_drop",
+        "old_price": "99.96",
+        "new_price": "84.07",
+        "pct_change": "-15.90",
+        "detected_at": "2026-12-20T07:48:55.755589Z",
+        "name": "Coffee grinder"
+    }
+]

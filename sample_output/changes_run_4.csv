@@ -1,0 +1,12 @@
+sku,name,change,old_price,new_price,pct_change
+NW-0001,Steel water bottle,out_of_stock,110.68,110.68,
+NW-0008,Tea kettle,out_of_stock,101.09,101.09,
+NW-0010,Salad bowl,back_in_stock,28.01,28.01,
+NW-0012,Dish rack,price_drop,89.99,80.22,-10.86
+NW-0019,Wall clock,price_drop,83.09,76.26,-8.22
+NW-0021,Photo frame,price_drop,42.94,38.48,-10.39
+NW-0022,Floor cushion,price_rise,90.66,103.07,13.69
+NW-0029,Side table,out_of_stock,79.12,79.12,
+NW-0032,Coasters,price_drop,67.74,59.61,-12.00
+NW-0038,Gym towel,price_rise,46.90,48.36,3.11
+NW-0044,Ankle weights,price_drop,13.53,11.11,-17.89

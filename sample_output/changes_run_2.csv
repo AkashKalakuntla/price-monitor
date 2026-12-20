@@ -1,0 +1,15 @@
+sku,name,change,old_price,new_price,pct_change
+NW-0001,Steel water bottle,price_drop,112.36,110.68,-1.50
+NW-0007,Cast iron pan,out_of_stock,53.82,53.82,
+NW-0008,Tea kettle,price_drop,109.83,88.50,-19.42
+NW-0010,Salad bowl,price_drop,31.58,28.01,-11.30
+NW-0010,Salad bowl,out_of_stock,31.58,28.01,
+NW-0013,Oven mitts,price_drop,72.01,64.00,-11.12
+NW-0016,Pepper mill,price_drop,9.00,8.23,-8.56
+NW-0023,Bookend pair,out_of_stock,62.36,62.36,
+NW-0032,Coasters,out_of_stock,67.74,67.74,
+NW-0033,Yoga mat,price_rise,54.75,60.55,10.59
+NW-0034,Resistance bands,price_drop,76.06,66.64,-12.38
+NW-0040,Kettlebell,out_of_stock,23.88,23.88,
+NW-0044,Ankle weights,price_drop,13.46,11.19,-16.86
+NW-0045,Exercise bench,price_rise,26.54,27.44,3.39
